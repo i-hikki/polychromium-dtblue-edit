@@ -1,0 +1,8 @@
+# The skin file itself is distributed through GitHub Releases, not the repo
+*.osk
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
